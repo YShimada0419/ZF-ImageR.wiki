@@ -1,3 +1,5 @@
+Last update: Nov. 28th, 2019
+
 1. Select the target datasets of AutoML Vision
     * https://console.cloud.google.com/vision/datasets
 2. Open "TEST & USE" tab and select "Python"
